@@ -8,6 +8,10 @@ namespace LeetCode.InterView_Special
     {
         public static void Main1(string[] args)
         {
+
+            Console.WriteLine("========== Remove Duplicate Characters from String ==========");
+
+
             Console.Write("Enter a string: ");
             string s = Console.ReadLine();
 

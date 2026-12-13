@@ -10,6 +10,8 @@ namespace C_Shap_All.Oops.Abstraction.Person_Stud_Teacher
     {
         public static void Main1(string[] args)
         {
+            Console.WriteLine("========== Person, Student and Teacher ==========");
+
             Teacher teacher = new Teacher("John Doe", 35, "Math", 10);
             Student student = new Student("Jane Smith", 17, 11, "S12345");
 

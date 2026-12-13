@@ -10,6 +10,8 @@ namespace C_Sharp_All.Basic
     {
         static void Main1(string[] args)
         {
+            Console.WriteLine("========== Palindrome Number ==========");
+
             int remainder, sum = 0, temp;
             int no; // Declare n without initializing it
 

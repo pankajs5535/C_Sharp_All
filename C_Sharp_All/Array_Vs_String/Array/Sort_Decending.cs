@@ -14,6 +14,8 @@ namespace Oops_All.Array_Vs_String.Array
             int choice, i, j, temp;
 
 
+            Console.WriteLine("========== Sort Array in Descending Order ==========");
+
             Console.Write("\n\n Sort elements of array in decending order :\n");
             Console.Write("---------------------------------------------------\n");
 

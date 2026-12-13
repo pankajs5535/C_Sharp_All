@@ -6,6 +6,8 @@ namespace LeetCode.InterView_Special
     {
         public static void Main1(string[] args)
         {
+            Console.WriteLine("========== Duplicate Characters in String ==========");
+
             string s = "geeksforgeeks";
 
             // Convert string to char array

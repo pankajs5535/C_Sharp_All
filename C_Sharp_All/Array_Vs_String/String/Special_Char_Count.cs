@@ -6,6 +6,8 @@ namespace C_Sharp_All.Array_Vs_String.String
     {
         static void Main1(string[] args)
         {
+            Console.WriteLine("========== Special Character Count ==========");
+
             // Create a Scanner equivalent in C#
             Console.WriteLine("Enter a string:");
             string str = Console.ReadLine();

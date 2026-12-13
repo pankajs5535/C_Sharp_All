@@ -36,6 +36,8 @@ namespace C_Sharp_All.Oops.Interface.Explicit_Interface
     {
         static void Main1(string[] args)
         {
+            Console.WriteLine("========== Explicit Interface Implementation ==========");
+
             Basic_Employee emp = new Basic_Employee();
             //emp.Show(); // cant create object beacause its explict interface 
 

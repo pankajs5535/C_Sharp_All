@@ -50,6 +50,7 @@
     <Compile Include="Array_Vs_String\Array\Sort_Decending.cs" />
     <Compile Include="Array_Vs_String\Array\Sum_of_all_elementes_in_array.cs" />
     <Compile Include="Array_Vs_String\String\Alpha_Numeric_Special_First.cs" />
+    <Compile Include="Array_Vs_String\String\Alpha_Numeric_Special_Three.cs" />
     <Compile Include="Array_Vs_String\String\Alpha_Numeric_Special_Two.cs" />
     <Compile Include="Array_Vs_String\String\Ascii_Value_of_String.cs" />
     <Compile Include="Array_Vs_String\String\Char_Occurance.cs" />
@@ -57,12 +58,14 @@
     <Compile Include="Array_Vs_String\String\Special_Char_Count.cs" />
     <Compile Include="Array_Vs_String\String\Strings_Reverse.cs" />
     <Compile Include="Array_Vs_String\String\String_vs_StringBuilder.cs" />
+    <Compile Include="Array_Vs_String\String\String_vs_StringBuilder_Geeks.cs" />
     <Compile Include="Array_Vs_String\String\Vowels_Count.cs" />
     <Compile Include="Basic\Armstrong_No.cs" />
     <Compile Include="Basic\Fibonacci.cs" />
     <Compile Include="Basic\Palindro_No.cs" />
     <Compile Include="Basic\Palindro_String.cs" />
     <Compile Include="Basic\Prime_No.cs" />
+    <Compile Include="Basic\Static_Vs_Instance.cs" />
     <Compile Include="Oops\Abstraction\Mobile_Demo\Mobile.cs" />
     <Compile Include="Oops\Abstraction\Mobile_Demo\MobileMain.cs" />
     <Compile Include="Oops\Abstraction\Mobile_Demo\Nokia.cs" />
@@ -82,6 +85,7 @@
     <Compile Include="Oops\Inheritance\Interface_to_Interface.cs" />
     <Compile Include="Oops\Inheritance\Multilevel.cs" />
     <Compile Include="Oops\Inheritance\Multiple.cs" />
+    <Compile Include="Oops\Inheritance\Multiple_Inheritance.cs" />
     <Compile Include="Oops\Inheritance\Single.cs" />
     <Compile Include="Oops\Interface\Basic_Employee\Basic_Employee.cs" />
     <Compile Include="Oops\Interface\Explicit_Interface\MainEmployee.cs" />

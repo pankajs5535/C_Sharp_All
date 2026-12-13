@@ -28,6 +28,7 @@ namespace C_Shap_All.Oops.Inheritance
     {
         static void Main1(string[] args)
         {
+            Console.WriteLine("========== Multilevel Inheritance ==========");
             AdminUser admin = new AdminUser { Id = 1, Name = "John Doe" };
             admin.GrantPermission();
         }

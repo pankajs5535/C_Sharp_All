@@ -8,6 +8,9 @@ namespace LeetCode.InterView_Special
     {
         static void Main1(string[] args)
         {
+
+            Console.WriteLine("========== Character Occurrence ==========");
+
             Console.WriteLine("Char_Occurance");
 
             Console.WriteLine("Enter a string:");

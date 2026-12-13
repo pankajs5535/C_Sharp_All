@@ -13,6 +13,8 @@ namespace Oops_All.Array_Vs_String.Array
             int[] arr = new int[50];
             int i, sum = 0, choice;
 
+            Console.WriteLine("========== Sum of All Array Elements ==========");
+
 
             Console.Write("\n\n Sum of all elements of array:\n");
             Console.Write("--------------------------------------\n");

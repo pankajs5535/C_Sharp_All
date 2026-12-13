@@ -11,6 +11,10 @@ namespace C_Shap_All.Oops.Polymorphism.Method_Overriding.Stud_Teacher
     {
         public static void Main1(string[] args)
         {
+
+            Console.WriteLine("========== Method Overriding - Student and Teacher ==========");
+
+
             // Creating objects
             Person person = new Person("John", 30);
             Teacher teacher = new Teacher("Alice", 45, "Math", 15);

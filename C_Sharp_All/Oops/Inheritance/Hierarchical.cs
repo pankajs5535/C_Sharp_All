@@ -36,6 +36,8 @@ namespace C_Shap_All.Oops.Inheritance
     {
         static void Main1(string[] args)
         {
+            Console.WriteLine("========== Hierarchical Inheritance ==========");
+
             EmailNotification emailNotification = new EmailNotification();
             emailNotification.SendEmail("user@example.com", "Welcome!");
 

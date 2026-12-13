@@ -8,6 +8,9 @@ namespace LeetCode.InterView_Special
     {
         public static void Main1(string[] args)
         {
+
+            Console.WriteLine("========== Arithmetic Difference Pattern ==========");
+
             int[] numbers = { 1, 3, 7, 13 };
 
             // Find last difference

@@ -24,6 +24,8 @@ namespace C_Sharp_All.Oops.Interface.Basic_Employee
     {
         static void Main1(string[] args)
         {
+            Console.WriteLine("========== Basic Employee Interface ==========");
+
             Basic_Employee b = new Basic_Employee();
             b.Show();
             Console.ReadLine();

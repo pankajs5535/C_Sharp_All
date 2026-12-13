@@ -4,9 +4,11 @@ namespace C_Sharp_All.Array_Vs_String.String
 {
     class Alpha_Numeric_Special_First
     {
-        static void Main(string[] args)
+        static void Main1(string[] args)
         {
             // Create a Scanner equivalent in C#
+
+            Console.WriteLine("========== Alphabet, Numeric and Special Characters - 1 ==========");
 
             Console.WriteLine("Alpha_Numeric_Special\r\n :");
 

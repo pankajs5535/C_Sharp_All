@@ -8,6 +8,10 @@ namespace LeetCode.InterView_Special
     {
         static void Main1(string[] args)
         {
+
+            Console.WriteLine("========== Sum to Target Amount ==========");
+
+
             Console.Write("Enter array size: ");
             int size = Convert.ToInt32(Console.ReadLine());
 

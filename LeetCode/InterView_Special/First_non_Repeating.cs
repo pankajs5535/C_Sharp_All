@@ -8,6 +8,9 @@ namespace LeetCode.InterView_Special
     {
         public static void Main1(string[] args)
         {
+
+            Console.WriteLine("========== First Non-Repeating Character ==========");
+
             Console.Write("Enter a string: ");
             string s = Console.ReadLine();
 

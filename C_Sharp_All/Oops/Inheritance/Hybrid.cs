@@ -42,6 +42,7 @@ namespace C_Shap_All.Oops.Inheritance
     {
         static void Main1(string[] args)
         {
+            Console.WriteLine("========== Hybrid Inheritance ==========");
             ElectricCar tesla = new ElectricCar();
             tesla.Start();
             tesla.Drive();

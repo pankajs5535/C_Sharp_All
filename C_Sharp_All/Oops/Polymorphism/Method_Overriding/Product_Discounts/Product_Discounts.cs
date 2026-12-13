@@ -40,6 +40,8 @@ namespace C_Sharp_All.Oops.Polymorphism.Method_Overriding.Product_Discounts
     {
         static void Main1()
         {
+            Console.WriteLine("========== Method Overriding - Product Discounts ==========");
+
             Product product = new Electronics { Price = 10000 };
             Console.WriteLine($"Electronics Discount: {product.CalculateDiscount()}");
 

@@ -10,6 +10,10 @@ namespace C_Sharp_All.Basic
     {
         static void Main1(String[] args)
         {
+
+            Console.WriteLine("========== Armstrong Number ==========");
+
+
             Console.Write("Enter a number: ");
             int number = int.Parse(Console.ReadLine());
             int sum = 0;

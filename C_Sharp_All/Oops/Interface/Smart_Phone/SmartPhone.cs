@@ -45,6 +45,9 @@ namespace C_Sharp_All.Oops.Interface.Smart_Phone
     {
         static void Main1(string[] args)
         {
+            Console.WriteLine("========== Smart Phone Interface ==========");
+
+
             SmartPhone sm = new SmartPhone();
 
             ((ICamera)sm).Start();

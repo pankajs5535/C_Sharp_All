@@ -38,6 +38,9 @@ namespace C_Sharp_All.Oops.Encapsulation
         }
         static void Main1(string[] args)
         {
+
+            Console.WriteLine("========== Encapsulation - Person Details ==========");
+
             Person p = new Person();
             p.setName("Doyal") ;
             p.setAge(30);

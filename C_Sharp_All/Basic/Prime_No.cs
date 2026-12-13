@@ -7,6 +7,8 @@ namespace C_Sharp_All.Basic
     {
         static void Main1(string[] args)
         {
+
+            Console.WriteLine("========== Prime Number ==========");
             Console.WriteLine("\nPrime Numbers!");
 
             Console.Write("\nEnter Your Choice: ");

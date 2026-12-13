@@ -38,6 +38,9 @@ namespace C_Sharp_All.Oops.Polymorphism.Method_Overloading
 
         static void Main1(string[] args)
         {
+
+            Console.WriteLine("Polymorphism Calc Static ");
+
             Console.WriteLine(Calc_Static.add(10, 20));
             Console.WriteLine(Calc_Static.add(10, 20, 30));
 

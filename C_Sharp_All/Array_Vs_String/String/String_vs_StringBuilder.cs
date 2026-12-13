@@ -24,6 +24,8 @@ namespace C_Sharp_All.Array_Vs_String.String
             sw1.Stop();
             //Console.WriteLine(str);
 
+
+            Console.WriteLine("========== String vs StringBuilder ==========");
             Console.WriteLine("------------------------------------");
 
             StringBuilder sb = new StringBuilder("Hello");

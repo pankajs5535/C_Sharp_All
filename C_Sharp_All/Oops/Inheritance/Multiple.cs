@@ -38,6 +38,7 @@ namespace C_Shap_All.Oops.Inheritance
     {
         static void Main1(string[] args)
         {
+            Console.WriteLine("========== Multiple Inheritance ==========");
             Employee employee = new Employee();
             employee.Name = "John Doe";
             employee.EmployeeId = 12345;

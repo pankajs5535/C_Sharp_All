@@ -65,6 +65,8 @@ namespace C_Sharp_All.Oops.Polymorphism.Method_Overriding.Stud_Teachers
     {
         public static void Main1(string[] args)
         {
+            Console.WriteLine("========== Method Overriding - Student and Teachers ==========");
+
             // Creating and displaying details for Persons class
             Console.WriteLine("Running: Persons class");
 

@@ -4,8 +4,12 @@ namespace C_Sharp_All.Array_Vs_String.String
 {
     class Alpha_Numeric_Special_Two
     {
-        static void Main(string[] args)
+        static void Main1(string[] args)
         {
+
+            Console.WriteLine("========== Alphabet, Numeric and Special Characters - 2 ==========");
+
+
             Console.WriteLine("Enter a string:");
             string str = Console.ReadLine();
 

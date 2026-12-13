@@ -13,6 +13,9 @@ namespace Oops_All.Array_Vs_String.Array
             int[] arr = new int[10];
             int choice, i, j, temp;
 
+
+            Console.WriteLine("========== Sort Array in Ascending Order ==========");
+
             Console.Write("\n\n Sort elements of array in ascending order :\n");
             Console.Write("---------------------------------------------------\n");
 

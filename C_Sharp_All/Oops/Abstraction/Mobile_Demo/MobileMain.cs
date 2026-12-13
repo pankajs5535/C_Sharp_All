@@ -11,6 +11,8 @@ namespace C_Shap_All.Oops.Abstraction.Mobile_Demo
     {
         public static void Main1(string[] args)
         {
+
+            Console.WriteLine("========== Mobile Abstraction Demo ==========");
             Samsung s = new Samsung();
             s.SetMobile("Galaxy", "Samsung", "White", "12mp");
             s.GetMobile();

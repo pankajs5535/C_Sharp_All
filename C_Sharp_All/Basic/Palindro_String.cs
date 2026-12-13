@@ -12,6 +12,7 @@ namespace C_Sharp_All.Basic
         {
             string original, reverse = "";
 
+            Console.WriteLine("========== Palindrome String ==========");
             Console.WriteLine("Enter a string or number");
             original = Console.ReadLine();
 

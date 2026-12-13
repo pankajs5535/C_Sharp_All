@@ -33,6 +33,8 @@ namespace C_Shap_All.Oops.Inheritance
     {
         static void Main1(string[] args)
         {
+            Console.WriteLine("========== Interface to Interface Inheritance ==========");
+
             LaserPrinter printer = new LaserPrinter();
             printer.Start();
             printer.Print();

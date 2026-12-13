@@ -205,6 +205,8 @@ namespace C_Sharp_All.Oops.Interface.Professional_Inteface
         {
             static void Main1(string[] args)
             {
+                Console.WriteLine("========== Professional Employee Payroll Interface ==========");
+
                 // Departments
                 List<IDepartment> departments = new List<IDepartment>()
             {

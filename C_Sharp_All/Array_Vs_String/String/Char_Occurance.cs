@@ -6,7 +6,8 @@ namespace C_Sharp_All.Array_Vs_String.String
     {
         static void Main1(string[] args)
         {
-            Console.WriteLine("Char_Occurance");
+
+            Console.WriteLine("========== Character Occurrence ==========");
 
             Console.WriteLine("Enter a string:");
             string str = Console.ReadLine();
@@ -20,7 +21,7 @@ namespace C_Sharp_All.Array_Vs_String.String
                 // Check if character already counted
                 for (int j = 0; j < i; j++) // j from start to end of string and == i have only one charactor
                 {
-                    if (str[j] == str[i]) // match found //  match found //picking charactor check with all duplicate one
+                    if (str[j] == str[i]) // check with all duplicate one
                     {
                         alreadyChecked = true;
                         break;

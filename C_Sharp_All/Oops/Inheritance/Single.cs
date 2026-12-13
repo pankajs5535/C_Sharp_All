@@ -27,6 +27,8 @@ namespace C_Shap_All.Oops.Inheritance
     {
         static void Main1(string[] args)
         {
+            Console.WriteLine("========== Single Inheritance ==========");
+
             FileLogger logger = new FileLogger();
             logger.LogToFile("Starting the application");
         }
