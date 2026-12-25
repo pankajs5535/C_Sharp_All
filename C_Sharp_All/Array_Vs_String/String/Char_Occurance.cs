@@ -19,7 +19,7 @@ namespace C_Sharp_All.Array_Vs_String.String
                 bool alreadyChecked = false;
 
                 // Check if character already counted
-                for (int j = 0; j < i; j++) // j from start to end of string and == i have only one charactor
+                for (int j = 0; j < i; j++)  
                 {
                     if (str[j] == str[i]) // check with all duplicate one
                     {
