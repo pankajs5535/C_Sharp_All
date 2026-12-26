@@ -55,3 +55,43 @@ namespace LeetCode.InterView_Special
         }
     }
 }
+
+
+/*
+ 
+ 
++---+---+------------+------------+---------+--------------+-------+----------------+
+| i | j | numbers[i] | numbers[j] | Sum     | Sum == target| found | Action         |
++---+---+------------+------------+---------+--------------+-------+----------------+
+| 0 | 1 |     2      |     7      |  9      |    False     | False | Continue       |
+| 0 | 2 |     2      |    11      |  13     |    False     | False | Continue       |
+| 0 | 3 |     2      |    15      |  17     |    False     | False | Continue       |
++---+---+------------+------------+---------+--------------+-------+----------------+
+| 1 | 2 |     7      |    11      |  18     |    False     | False | Continue       |
+| 1 | 3 |     7      |    15      |  22     |    False     | False | Continue       |
++---+---+------------+------------+---------+--------------+-------+----------------+
+| 2 | 3 |    11      |    15      |  26     |    True      | True  | Pair found     |
++---+---+------------+------------+---------+--------------+-------+----------------+
+
+Final Pair: 11 and 15
+
+Numbers are: 11 and 15
+
+
+ 
++-------------------------------+-----------------------------+
+| Code                          | Purpose                     |
++-------------------------------+-----------------------------+
+| i = 0                         | Select first number         |
+| j = i + 1                     | Select next number          |
+| numbers[i] + numbers[j]       | Add both numbers            |
+| Sum == targetAmount           | Check target condition      |
+| found = true                  | Pair found                  |
+| break                         | Stop inner loop             |
+| if (found) break              | Stop outer loop             |
+| if (!found)                   | No matching pair found      |
++-------------------------------+-----------------------------+
+ 
+
+
+*/ 

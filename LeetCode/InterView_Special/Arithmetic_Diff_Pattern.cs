@@ -6,7 +6,7 @@ namespace LeetCode.InterView_Special
 {
     public class Arithmetic_Diff_Pattern
     {
-        public static void Main(string[] args)
+        public static void Main1(string[] args)
         {
 
             Console.WriteLine("========== Arithmetic Difference Pattern ==========");

@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace LeetCode.InterView_Special
 {
@@ -41,3 +42,23 @@ namespace LeetCode.InterView_Special
         }
     }
 }
+
+/*
+ 
+
++---+------+---+------+--------+---------------+-------+--------+
+| i | s[i] | j | s[j] | i != j | s[i] == s[j]  | Found | Result |
++---+------+---+------+--------+---------------+-------+--------+
+| 0 |  s   | 0 |  s   | False  |     True      | False |   -    |
+| 0 |  s   | 1 |  w   | True   |     False     | False |   -    |
+| 0 |  s   | 2 |  i   | True   |     False     | False |   -    |
+| 0 |  s   | 3 |  s   | True   |     True      | True  |   -    |
++---+------+---+------+--------+---------------+-------+--------+
+| 1 |  w   | 0 |  s   | True   |     False     | False |   -    |
+| 1 |  w   | 1 |  w   | False  |     True      | False |   -    |
+| 1 |  w   | 2 |  i   | True   |     False     | False |   -    |
+| 1 |  w   | 3 |  s   | True   |     False     | False |   -    |
+| 1 |  w   | 4 |  s   | True   |     False     | False |   w    |
++---+------+---+------+--------+---------------+-------+--------+
+ 
+*/

@@ -6,7 +6,8 @@ namespace LeetCode.InterView_Special
 {
     public class Duplicate_Characters_in_String
     {
-        public static void Main1(string[] args)
+        //public static void Main1(string[] args)
+        static void Main1(string[] args)
         {
             Console.WriteLine("========== Duplicate Characters in String ==========");
 
@@ -69,185 +70,64 @@ namespace LeetCode.InterView_Special
 
 /*
 
-1. First, understand our array
-Original string:
-string s = "geeksforgeeks";
+ Original:  g e e k s f o r g e e k s
 
-
-After sorting:
-Index:  0  1  2  3  4  5  6  7  8  9  10 11 12
-Value:  e  e  e  e  f  g  g  k  k  o  r  s  s
-
-
-Our objective is to count consecutive identical characters.
-2. Outer for loop
-for (int i = 0; i < arr.Length;)
-
-
-A for loop normally has three parts:
-for (initialization; condition; increment)
-
-
-In our code:
-- int i = 0 → Start from index 0.
-- i < arr.Length → Continue while i is less than array length.
-- Third part is empty → We manually update i inside the loop.
-Why no i++?
-
-Because we don't always want to move one position. Sometimes we need to skip multiple characters that we have already counted.
-3. Initialize count
-int count = 1;
-
-
-Why initialize with 1?
-
-Because the current character itself is already counted once.
-
-For example:
-e  e  e  e
-↑
-i = 0
-
-
-We already have one e, so count = 1.
-4. Understand the while loop
-Original code:
-while (i + count < arr.Length && arr[i] == arr[i + count])
-{
-    count++;
-}
-
-
-This loop checks whether the next character is identical to the current character.
-
-Let's divide the condition into two parts.
-
-First condition:
-i + count < arr.Length
-
-
-Checks whether the next index is within the array boundary.
-
-Second condition:
-arr[i] == arr[i + count]
-
-
-Checks whether both characters are equal.
-
-&& means both conditions must be true.
-Dry run with actual values
-Initially:
-i = 0;
-count = 1;
-arr.Length = 13;
-
-
-Now let's substitute these values into the actual condition.
-Iteration 1
-while (0 + 1 < 13 && arr[0] == arr[1])
-
-
-- 1 < 13 → True
-- arr[0] == arr[1] → e == e → True
-- Both conditions are true.
-Therefore:
-count++; // count = 2
-
-
-Iteration 2
-while (0 + 2 < 13 && arr[0] == arr[2])
-
-
-- 2 < 13 → True
-- arr[0] == arr[2] → e == e → True
-Therefore:
-count++; // count = 3
-
-
-Iteration 3
-while (0 + 3 < 13 && arr[0] == arr[3])
-
-
-- 3 < 13 → True
-- arr[0] == arr[3] → e == e → True
-Therefore:
-count++; // count = 4
-
-
-Iteration 4
-while (0 + 4 < 13 && arr[0] == arr[4])
-
-
-- 4 < 13 → True
-- arr[0] == arr[4] → e == f → False
-While loop stops
-Final values:
-i = 0;
-count = 4;
+Sorted:    e e e e e f g g k k o r s
+Index:     0 1 2 3 4 5 6 7 8 9 10 11 12
 
 
 
-Important: i does not change inside the while loop. Only count changes.
-5. Print duplicate characters
-if (count > 1)
-{
-    Console.WriteLine(arr[i] + " = " + count);
-}
++---+---+--------+--------+-----------------------------+---------+
+| i | j | arr[i] | arr[j] | Condition (arr[i] > arr[j]) | Action  |
++---+---+--------+--------+-----------------------------+---------+
+| 0 | 1 |   g    |   e    |            True             | Swap    |
+| 0 | 2 |   e    |   e    |            False            | No swap |
+| 0 | 3 |   e    |   k    |            False            | No swap |
+| 0 | 4 |   e    |   s    |            False            | No swap |
++---+---+--------+--------+-----------------------------+---------+
+| . | . |   .    |   .    |              .              |   ...   |
++---+---+--------+--------+-----------------------------+---------+
+
+Final Sorted Array:
+e  e  e  e  e  f  g  g  k  k  o  r  s
 
 
-Why count > 1?
+ 
+ 
 
-Because we only want duplicate characters.
-- e occurs 4 times → Print e = 4.
-- f occurs once → Don't print.
-6. Update the index
-i += count;
+ +----+--------+-------+---------+--------------+-------------------------------+-------+--------+--------+
+| i  | arr[i] | count | i+count | arr[i+count] | while condition               | Compa | Fcount | Output |
++----+--------+-------+---------+--------------+-------------------------------+-------+--------+--------+
+| 0  |   e    |   1   |    1    |      e       | 1 < 13 && e == e              | True  |   5    | e = 5  |
+| 0  |   e    |   2   |    2    |      e       | 2 < 13 && e == e              | True  |   5    |   -    |
+| 0  |   e    |   3   |    3    |      e       | 3 < 13 && e == e              | True  |   5    |   -    |
+| 0  |   e    |   4   |    4    |      e       | 4 < 13 && e == e              | True  |   5    |   -    |
+| 0  |   e    |   5   |    5    |      f       | 5 < 13 && e == f              | False |   5    |   -    |
++----+--------+-------+---------+--------------+-------------------------------+-------+--------+--------+
+| 5  |   f    |   1   |    6    |      g       | 6 < 13 && f == g              | False |   1    |   -    |
++----+--------+-------+---------+--------------+-------------------------------+-------+--------+--------+
+| 6  |   g    |   1   |    7    |      g       | 7 < 13 && g == g              | True  |   2    | g = 2  |
+| 6  |   g    |   2   |    8    |      k       | 8 < 13 && g == k              | False |   2    |   -    |
++----+--------+-------+---------+--------------+-------------------------------+-------+--------+--------+
+| 8  |   k    |   1   |    9    |      k       | 9 < 13 && k == k              | True  |   2    | k = 2  |
+| 8  |   k    |   2   |   10    |      o       | 10 < 13 && k == o             | False |   2    |   -    |
++----+--------+-------+---------+--------------+-------------------------------+-------+--------+--------+
+| 10 |   o    |   1   |   11    |      r       | 11 < 13 && o == r             | False |   1    |   -    |
++----+--------+-------+---------+--------------+-------------------------------+-------+--------+--------+
+| 11 |   r    |   1   |   12    |      s       | 12 < 13 && r == s             | False |   1    |   -    |
++----+--------+-------+---------+--------------+-------------------------------+-------+--------+--------+
+| 12 |   s    |   1   |   13    |     N/A      | 13 < 13 (Boundary False)      | False |   1    |   -    |
++----+--------+-------+---------+--------------+-------------------------------+-------+--------+--------+
 
 
-This is equivalent to:
-i = i + count;
 
 
-Our current values:
-i = 0;
-count = 4;
-
-
-Calculation:
-i = 0 + 4
-i = 4
-
-
-Now the next iteration starts at index 4 (f).
-
-Why skip indexes 0, 1, 2 and 3? Because we have already counted all four e characters.
-7. Complete dry run
-Character group	Starting index (i)	Count	Next index (i)
-e e e e	0	4	4
-f	4	1	5
-g g	5	2	7
-k k	7	2	9
-o	9	1	10
-r	10	1	11
-s s	11	2	13
-When i = 13, the condition i < arr.Length becomes false, and the loop terminates.
-
-Final output:
-e = 4
+Final Output:
+e = 5
 g = 2
 k = 2
-s = 2
-
-
-8. Check your understanding
-Suppose the sorted array is:
-a  a  a  b  b  c
-
-
-Initially:
-int i = 0;
-int count = 1; 
-
+ 
 
 
 */
+
