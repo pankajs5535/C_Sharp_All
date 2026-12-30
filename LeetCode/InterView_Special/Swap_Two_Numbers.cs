@@ -29,6 +29,52 @@ namespace LeetCode.InterView_Special
             Console.WriteLine("\nAfter Swapping:");
             Console.WriteLine("a = " + a);
             Console.WriteLine("b = " + b);
+
         }
     }
 }
+
+
+/*
+ 
+Sample Input:
+a = 10
+b = 20
+
+Expected Output:
+
+Before Swapping:
+a = 10
+b = 20
+
+After Swapping:
+a = 20
+b = 10
+
+
+DRY RUN TABLE
+
++-------+----------------+----------------------+-------+-------+
+| Step  | Statement      | Calculation          | a     | b     |
++-------+----------------+----------------------+-------+-------+
+| Start | Initial values | -                    | 10    | 20    |
+| 1     | a = a + b      | 10 + 20              | 30    | 20    |
+| 2     | b = a - b      | 30 - 20              | 30    | 10    |
+| 3     | a = a - b      | 30 - 10              | 20    | 10    |
++-------+----------------+----------------------+-------+-------+
+
+
+FINAL OUTPUT
+
+Before Swapping:
+a = 10
+b = 20
+
+After Swapping:
+a = 20
+b = 10
+*/
+
+
+
+ 

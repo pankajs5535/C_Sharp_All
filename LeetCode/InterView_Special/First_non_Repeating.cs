@@ -45,20 +45,28 @@ namespace LeetCode.InterView_Special
 
 /*
  
+Swiss
 
-+---+------+---+------+--------+---------------+-------+--------+
-| i | s[i] | j | s[j] | i != j | s[i] == s[j]  | Found | Result |
-+---+------+---+------+--------+---------------+-------+--------+
-| 0 |  s   | 0 |  s   | False  |     True      | False |   -    |
-| 0 |  s   | 1 |  w   | True   |     False     | False |   -    |
-| 0 |  s   | 2 |  i   | True   |     False     | False |   -    |
-| 0 |  s   | 3 |  s   | True   |     True      | True  |   -    |
-+---+------+---+------+--------+---------------+-------+--------+
-| 1 |  w   | 0 |  s   | True   |     False     | False |   -    |
-| 1 |  w   | 1 |  w   | False  |     True      | False |   -    |
-| 1 |  w   | 2 |  i   | True   |     False     | False |   -    |
-| 1 |  w   | 3 |  s   | True   |     False     | False |   -    |
-| 1 |  w   | 4 |  s   | True   |     False     | False |   w    |
-+---+------+---+------+--------+---------------+-------+--------+
- 
+
+- i = 1
+- s[i] = 'w'
+- The inner loop checks all characters.
+- No other 'w' is found.
+- found remains false.
+Then if (!found) executes and stores 'w' in result.
+
++---+---+------+-------+--------+---------------+-------+--------+
+| i | j | s[i] | s[j]  | i != j | s[i] == s[j]  | Found | Result |
++---+---+------+-------+--------+---------------+-------+--------+
+| 0 | 0 |  s   |   s   | False  |     True      | False |   -    |
+| 0 | 1 |  s   |   w   | True   |     False     | False |   -    |
+| 0 | 2 |  s   |   i   | True   |     False     | False |   -    |
+| 0 | 3 |  s   |   s   | True   |     True      | True  |   -    |
++---+---+------+-------+--------+---------------+-------+--------+
+| 1 | 0 |  w   |   s   | True   |     False     | False |   -    |
+| 1 | 1 |  w   |   w   | False  |     True      | False |   -    |
+| 1 | 2 |  w   |   i   | True   |     False     | False |   -    |
+| 1 | 3 |  w   |   s   | True   |     False     | False |   -    |
+| 1 | 4 |  w   |   s   | True   |     False     | False |   w    |
++---+---+------+-------+--------+---------------+-------+--------+
 */

@@ -8,9 +8,9 @@ using System.Threading.Tasks;
 
 namespace C_Sharp_All.Array_Vs_String.String
 {
-    internal class String_vs_StringBuilder
+    public class String_vs_StringBuilder
     {
-        static void Main1(string[] args)
+        static void Main(string[] args)
         {
             string str = "pankaj";
             Stopwatch sw1 = new Stopwatch();
@@ -46,3 +46,49 @@ namespace C_Sharp_All.Array_Vs_String.String
         }
     }
 }
+
+
+/*
+STRING VS STRINGBUILDER
+
+STRING LOOP
+
++------------+-------+-------------------------------+
+| Iteration  | i     | Operation                     |
++------------+-------+-------------------------------+
+| Initial    | -     | str = "pankaj"                |
+| 1          | 0     | str = "pankaj0"               |
+| 2          | 1     | Creates new string "pankaj01" |
+| 3          | 2     | Creates new string "pankaj012"|
+| 4          | 3     | Creates new string "...0123"  |
+| ...        | ...   | New string created each time  |
+| 100000     | 99999 | Creates another new string    |
++------------+-------+-------------------------------+
+
+STRINGBUILDER LOOP
+
++------------+-------+-------------------------------+
+| Iteration  | i     | Operation                     |
++------------+-------+-------------------------------+
+| Initial    | -     | sb = "Hello"                  |
+| 1          | 0     | sb = "Hello0"                 |
+| 2          | 1     | sb = "Hello01"                |
+| 3          | 2     | sb = "Hello012"               |
+| 4          | 3     | sb = "Hello0123"              |
+| ...        | ...   | Appends to existing object    |
+| 100000     | 99999 | Appends 99999                 |
++------------+-------+-------------------------------+
+
+STRING VS STRINGBUILDER
+
++------------------+-----------------------------+
+| String           | StringBuilder               |
++------------------+-----------------------------+
+| Immutable        | Mutable                     |
+| Cannot modify    | Can modify existing object |
+| Creates new      | Modifies existing buffer   |
+| object on change |                             |
+| Slower for many  | Faster for many             |
+| modifications    | modifications               |
++------------------+-----------------------------+
+*/

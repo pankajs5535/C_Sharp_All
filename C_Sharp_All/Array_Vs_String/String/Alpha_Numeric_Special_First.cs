@@ -4,7 +4,7 @@ namespace C_Sharp_All.Array_Vs_String.String
 {
     class Alpha_Numeric_Special_First
     {
-        static void Main1(string[] args)
+        static void Main(string[] args)
         {
             // Create a Scanner equivalent in C#
 

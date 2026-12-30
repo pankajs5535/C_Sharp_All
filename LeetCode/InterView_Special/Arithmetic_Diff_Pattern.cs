@@ -26,3 +26,39 @@ namespace LeetCode.InterView_Special
         }
     }
 }
+
+
+/*
+Sample Input:
+numbers = { 1, 3, 7, 13 }
+
+Expected Output:
+Next number is: 21
+
+
+DRY RUN TABLE
+
++-------+--------+----------------+------------------+
+| Step  | Value  | Calculation    | Result           |
++-------+--------+----------------+------------------+
+| 1     | 1, 3   | 3 - 1          | Difference = 2   |
+| 2     | 3, 7   | 7 - 3          | Difference = 4   |
+| 3     | 7, 13  | 13 - 7         | Difference = 6   |
++-------+--------+----------------+------------------+
+
+
+VARIABLE CALCULATION
+
++------------------+----------------------+--------+
+| Variable         | Calculation          | Value  |
++------------------+----------------------+--------+
+| lastDifference   | 13 - 7               | 6      |
+| nextDifference   | 6 + 2                | 8      |
+| nextNumber       | 13 + 8               | 21     |
++------------------+----------------------+--------+
+
+
+FINAL OUTPUT
+
+Next number is: 21
+*/

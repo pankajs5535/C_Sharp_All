@@ -42,30 +42,58 @@ namespace C_Sharp_All.Array_Vs_String.String
 
 
 
-// Basic Program
-
 /*
+
+str = "banana"
+
+
++---+---+------+--------+----------------------+---------------+-------------+------------+
+| i | j | str[i]| str[j]| str[j] == str[i]     | alreadyChecked| Action      | ASCII Value|
++---+---+------+--------+----------------------+---------------+-------------+------------+
+| 0 | - |  b   |   -    |         -            | False         | Print b     |     98     |
++---+---+------+--------+----------------------+---------------+-------------+------------+
+| 1 | 0 |  a   |   b    |       False          | False         | Print a     |     97     |
++---+---+------+--------+----------------------+---------------+-------------+------------+
+| 2 | 0 |  n   |   b    |       False          | False         | Continue    |     -      |
+| 2 | 1 |  n   |   a    |       False          | False         | Print n     |    110     |
++---+---+------+--------+----------------------+---------------+-------------+------------+
+| 3 | 0 |  a   |   b    |       False          | False         | Continue    |     -      |
+| 3 | 1 |  a   |   a    |       True           | True          | break       |     -      |
+| 3 | - |  a   |   -    |         -            | True          | continue    |     -      |
++---+---+------+--------+----------------------+---------------+-------------+------------+
+| 4 | 0 |  n   |   b    |       False          | False         | Continue    |     -      |
+| 4 | 1 |  n   |   a    |       False          | False         | Continue    |     -      |
+| 4 | 2 |  n   |   n    |       True           | True          | break       |     -      |
+| 4 | - |  n   |   -    |         -            | True          | continue    |     -      |
++---+---+------+--------+----------------------+---------------+-------------+------------+
+| 5 | 0 |  a   |   b    |       False          | False         | Continue    |     -      |
+| 5 | 1 |  a   |   a    |       True           | True          | break       |     -      |
+| 5 | - |  a   |   -    |         -            | True          | continue    |     -      |
++---+---+------+--------+----------------------+---------------+-------------+------------+
+
+
+
 
 class Ascii_Value_of_String
 {
-    static void Main1(string[] args)
-    {
-        // Read string input from the user
-        Console.WriteLine("Enter a string: ");
-        string str = Console.ReadLine();
+   static void Main1(string[] args)
+   {
+       // Read string input from the user
+       Console.WriteLine("Enter a string: ");
+       string str = Console.ReadLine();
 
-        Console.WriteLine("===========================================");
+       Console.WriteLine("===========================================");
 
-        // Printing ASCII values of each character
-        foreach (char ch in str)
-        {
-            int asciiValue = ch;
-            Console.WriteLine("Ascii value of " + ch + " is == " + asciiValue);
-        }
+       // Printing ASCII values of each character
+       foreach (char ch in str)
+       {
+           int asciiValue = ch;
+           Console.WriteLine("Ascii value of " + ch + " is == " + asciiValue);
+       }
 
-        // Hold the console window open
-        Console.ReadLine();
-    }
+       // Hold the console window open
+       Console.ReadLine();
+   }
 }
 
 

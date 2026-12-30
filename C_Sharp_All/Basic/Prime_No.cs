@@ -46,46 +46,7 @@ namespace C_Sharp_All.Basic
 
 
 // Another Option
-
-/*
-  
-using System;
-
-
-namespace C_Sharp_Object.Basic
-{
-    class Prime_No
-    {
-        static void Main(string[] args)
-        {
-            int i, j, count = 0;
-
-            int choice = int.Parse(Console.ReadLine());
-
-            for (i = 2; i < choice; i++)
-            {
-                bool isPrime = true;
-
-                for (j = 2; j < i; j++)
-                {
-                    if (i % j == 0)
-                    {
-                        isPrime = false;
-                        break;
-                    }
-                }
-
-                if (isPrime)
-                    Console.WriteLine(i + " is prime");
-            }
-        }
-    }
-}
-
-
-*/
-
-
+ 
 
 /*
  

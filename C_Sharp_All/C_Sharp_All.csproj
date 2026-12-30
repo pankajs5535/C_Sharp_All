@@ -53,7 +53,6 @@
     <Compile Include="Array_Vs_String\String\Alpha_Numeric_Special_Three.cs" />
     <Compile Include="Array_Vs_String\String\Alpha_Numeric_Special_Two.cs" />
     <Compile Include="Array_Vs_String\String\Ascii_Value_of_String.cs" />
-    <Compile Include="Array_Vs_String\String\Char_Occurance.cs" />
     <Compile Include="Array_Vs_String\String\Convert_Upper_Lower.cs" />
     <Compile Include="Array_Vs_String\String\Special_Char_Count.cs" />
     <Compile Include="Array_Vs_String\String\Strings_Reverse.cs" />
@@ -61,6 +60,7 @@
     <Compile Include="Array_Vs_String\String\String_vs_StringBuilder_Geeks.cs" />
     <Compile Include="Array_Vs_String\String\Vowels_Count.cs" />
     <Compile Include="Basic\Armstrong_No.cs" />
+    <Compile Include="Basic\Char_Occurance.cs" />
     <Compile Include="Basic\Fibonacci.cs" />
     <Compile Include="Basic\Palindro_No.cs" />
     <Compile Include="Basic\Palindro_String.cs" />
